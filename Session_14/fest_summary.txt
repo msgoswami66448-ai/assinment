@@ -1,0 +1,7 @@
+Total collection: INR 2600
+Registrations per department:
+CSE: 3
+Mech: 3
+Civil: 3
+EC: 3
+
