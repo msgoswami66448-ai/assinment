@@ -1,0 +1,13 @@
+reg_id,name,department,amount
+FEST001,Meet,CSE,150
+FEST002,Aarav,Mech,150
+FEST003,Diya,Civil,350
+FEST004,Rohan,EC,150
+FEST005,Priya,CSE,150
+FEST006,Karan,Mech,350
+FEST007,Nisha,Civil,150
+FEST008,Arjun,EC,150
+FEST009,Isha,CSE,350
+FEST010,Dev,Mech,150
+FEST011,Mira,Civil,150
+FEST012,Jay,EC,350
