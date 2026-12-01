@@ -1,0 +1,7 @@
+reg_id,name,department,ticket_type,amount_inr
+DIRTY001,Meera,CSE,Day,150
+DIRTY002,Dev,Mech,Pass,350
+DIRTY003,Kavya,Civil,Day,150
+DIRTY004,Arjun,EC,Pass,350
+DIRTY007,Anaya,Civil,Pass,350
+DIRTY009,Mira,CSE,Day,150

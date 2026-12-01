@@ -1,0 +1,1 @@
+DIRTY005: Invalid ticket_type: VIP\nDIRTY006: Invalid amount for Day: expected 150, got 350\nDIRTY008: invalid literal for int() with base 10: 'abc'\nDIRTY010: Invalid amount for Day: expected 150, got 350\n
