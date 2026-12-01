@@ -1,0 +1,27 @@
+[
+  {
+    "datetime": "2026-03-14 23:10",
+    "distance_km": 6.2,
+    "fare_rs": 109
+  },
+  {
+    "datetime": "2026-03-15 13:00",
+    "distance_km": 1.2,
+    "fare_rs": 25
+  },
+  {
+    "datetime": "2026-03-15 04:30",
+    "distance_km": 3.5,
+    "fare_rs": 64
+  },
+  {
+    "datetime": "2026-03-15 18:45",
+    "distance_km": 8.0,
+    "fare_rs": 110
+  },
+  {
+    "datetime": "2026-03-15 22:20",
+    "distance_km": 2.0,
+    "fare_rs": 40
+  }
+]
