@@ -1,0 +1,5 @@
+SAMPLE LOG — illustrative entries only; run aqi_hourly_job.py to generate actual timestamped errors.
+2026-12-05T00:00:00+05:30 | Expected invalid-variable test failure (HTTP 400): sample HTTPError: 400 Client Error
+2026-12-05T00:00:02+05:30 | RequestException for (23.03, 72.58), attempt 1/3: sample ConnectionError: unreachable host
+2026-12-05T00:00:04+05:30 | RequestException for (23.03, 72.58), attempt 2/3: sample ConnectionError: unreachable host
+2026-12-05T00:00:08+05:30 | RequestException for (23.03, 72.58), attempt 3/3: sample ConnectionError: unreachable host
